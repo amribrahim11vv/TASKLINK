@@ -100,6 +100,6 @@ erDiagram
 ---
 
 <div align="center">
-  <p><b>Built with ❤️ by Amr Ibrahim</b></p>
+  <p><b>Built by Amr Ibrahim - Data Engineer & ML Engineer</b></p>
   <p>Developing Smart Solutions for the Omani Service Market</p>
 </div>
